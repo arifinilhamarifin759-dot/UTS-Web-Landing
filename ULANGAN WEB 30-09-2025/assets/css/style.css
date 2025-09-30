@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    font-family: "Monserrat", sans-serif;
+}
+
+.navbar-container {
+  color: rgb(0, 0, 0);
+  padding: 10px 0;
+  border-bottom: 1px solid #ccc; 
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.nav-list ul li {
+  margin-left: 20px;
+}
+
+.nav-list ul li a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  font-weight: normal;
+}
+
+.nav-list ul li a:hover {
+  text-decoration: underline;
+}
+
+#about {
+  text-align: center;
+  margin: 3em auto;
+  max-width: 600px;
+  padding: 0 1em;
+}
+
+#about img {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+#about h2 {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+#about p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+#blogs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.blogs {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.blogs img {
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+}
+
+#contact h2 {
+  text-align: center;
+  margin-top: 3em;
+  margin-bottom: 1em;
+  font-size: 28px;
+}
+
+#contact form {
+  max-width: 500px; 
+  margin: 0 auto;
+  text-align: center;
+}
+
+.input-box {
+  display: block;  
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.8em;
+  font-size: 14px;
+  color: black;
+  background-color: rgb(241, 241, 241);
+  border: 1px solid black;   
+  border-radius: 0.5em;
+  margin: 0.6em 0;
+  resize: none;
+  box-sizing: border-box;
+}
+
+.btn-1 {
+  width: 200px; 
+  padding: 0.8em;
+  font-size: 16px;
+  border: none;
+  border-radius: 0.5em;
+  background: #000000;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-1:hover {
+  background: #ffffff;
+  color: black;
+  border: 1px solid black;
+}
+
+footer {
+  background-color: #000000;  
+  text-align: center;
+  padding: 1em 0;
+  margin-top: 3em;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+  color: #ffffff;
+}
